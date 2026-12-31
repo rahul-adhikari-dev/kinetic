@@ -137,7 +137,7 @@
 
 <footer class="flex flex-wrap items-baseline justify-between gap-6 px-[3vw] py-12">
 	<p class="text-dim max-w-[62ch]">
-		Kinetic is open source under Apache 2.0. Speech recognition is
+		Kinetic is <a class="text-screen underline underline-offset-4" href="https://github.com/rahul-adhikari-dev/kinetic">open source</a> under Apache 2.0. Speech recognition is
 		<a class="text-screen underline underline-offset-4" href="https://github.com/dkaraush/tinyasr">TinyASR, released by Telegram</a>. The Kennedy footage is
 		from <a class="text-screen underline underline-offset-4" href="https://images.nasa.gov/details/jsc2019m000363_We_Chose_The_Inspiration_of_Apollo_mp4_1_720">NASA</a>.
 		Neither is affiliated with this project.
