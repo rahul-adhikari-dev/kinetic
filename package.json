@@ -1,0 +1,62 @@
+{
+  "name": "kinetic",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run src",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^4.0.2",
+    "@sveltejs/kit": "^3.7.0",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "playwright": "^1.66.1",
+    "svelte": "^5.64.0",
+    "svelte-check": "^4.8.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-devanagari": "^6.0.0",
+    "@fontsource-variable/anybody": "^6.0.2",
+    "@fontsource-variable/instrument-sans": "^6.0.1",
+    "@fontsource-variable/noto-sans-arabic": "^6.0.1",
+    "@fontsource-variable/noto-sans-armenian": "^6.0.1",
+    "@fontsource-variable/noto-sans-bengali": "^6.0.1",
+    "@fontsource-variable/noto-sans-ethiopic": "^6.0.1",
+    "@fontsource-variable/noto-sans-georgian": "^6.0.2",
+    "@fontsource-variable/noto-sans-gujarati": "^6.0.1",
+    "@fontsource-variable/noto-sans-gurmukhi": "^6.0.1",
+    "@fontsource-variable/noto-sans-hebrew": "^6.0.2",
+    "@fontsource-variable/noto-sans-hk": "^6.0.1",
+    "@fontsource-variable/noto-sans-jp": "^6.0.1",
+    "@fontsource-variable/noto-sans-kannada": "^6.0.1",
+    "@fontsource-variable/noto-sans-khmer": "^6.0.1",
+    "@fontsource-variable/noto-sans-kr": "^6.0.1",
+    "@fontsource-variable/noto-sans-lao": "^6.0.1",
+    "@fontsource-variable/noto-sans-malayalam": "^6.0.1",
+    "@fontsource-variable/noto-sans-myanmar": "^6.0.0",
+    "@fontsource-variable/noto-sans-oriya": "^6.0.1",
+    "@fontsource-variable/noto-sans-sc": "^6.0.1",
+    "@fontsource-variable/noto-sans-sinhala": "^6.0.1",
+    "@fontsource-variable/noto-sans-tamil": "^6.0.1",
+    "@fontsource-variable/noto-sans-tc": "^6.0.1",
+    "@fontsource-variable/noto-sans-telugu": "^6.0.1",
+    "@fontsource-variable/noto-sans-thai": "^6.0.1",
+    "@fontsource-variable/roboto-flex": "^6.0.2",
+    "mediabunny": "^1.66.8"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  }
+}

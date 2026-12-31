@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-*: initial;
+	--color-black: #000;
+	--color-house: #2a0710;
+	--color-pit: #180308;
+	--color-velvet: #4b0d1d;
+	--color-curtain: #8e1230;
+	--color-subtitle: #ffe14d;
+	--color-screen: #fff8f4;
+	--color-dim: #dcaab4;
+
+	--font-*: initial;
+	--font-display: 'Anybody Variable', system-ui, sans-serif;
+	--font-body: 'Instrument Sans Variable', system-ui, sans-serif;
+
+	--ease-land: cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+@layer base {
+	html {
+		@apply bg-house text-screen font-body antialiased;
+		scroll-behavior: smooth;
+	}
+	h1,
+	h2 {
+		@apply font-display text-balance;
+		font-weight: 800;
+		font-stretch: 112%;
+		line-height: 0.95;
+		letter-spacing: -0.015em;
+	}
+	button,
+	select,
+	summary,
+	[role='button'] {
+		cursor: pointer;
+	}
+	button:disabled {
+		cursor: not-allowed;
+	}
+	:focus-visible {
+		outline: 3px solid var(--color-subtitle);
+		outline-offset: 3px;
+	}
+	input[type='range'] {
+		accent-color: var(--color-subtitle);
+	}
+	::selection {
+		background: var(--color-subtitle);
+		color: var(--color-house);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+		* {
+			transition-duration: 0.01ms !important;
+		}
+	}
+}
+
+@utility btn {
+	@apply font-display inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-base;
+	font-weight: 700;
+	font-stretch: 100%;
+	transition: font-stretch 0.25s var(--ease-land), background-color 0.15s;
+	&:hover:not(:disabled) {
+		font-stretch: 125%;
+	}
+	&:disabled {
+		opacity: 0.5;
+	}
+}
+@utility btn-main {
+	@apply bg-subtitle text-house;
+}
+@utility btn-quiet {
+	@apply text-screen ring-dim/50 ring-1 ring-inset;
+	&:hover:not(:disabled) {
+		@apply bg-velvet;
+	}
+}
