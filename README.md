@@ -2,6 +2,8 @@
 
 Captions that move when you speak. Drop in a video and get animated, word-by-word captions, then save it as an MP4. Free, open source, and it runs entirely in your browser: your video is never uploaded.
 
+**[Try it live](https://kinetic-iota-six.vercel.app)**
+
 ![The Kinetic front page, with letters swelling under the pointer](docs/hero.jpg)
 ![The studio: transcript, video preview and word timeline](docs/studio.jpg)
 
